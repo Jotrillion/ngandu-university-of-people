@@ -113,7 +113,7 @@
     @media (max-width: 760px) {
       .notice { padding-inline: 16px; font-size: 10px; }
       .site-header { height: 70px; padding-inline: 5vw; }
-      .nav a:not(.nav-cta) { display: none; }
+      .nav a:not(.nav-cta):not([href="#care"]) { display: none; }
       .nav { gap: 10px; }
       .nav .nav-cta { padding: 10px 12px; font-size: 11px; }
       .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 56px; gap: 36px; }
@@ -153,6 +153,7 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#pathways">Study pathways</a>
       <a href="#fields">Fields of study</a>
+      <a href="#care">Telemedicine hospital</a>
       <a href="#funding">Funding model</a>
       <a href="#about">Our approach</a>
       <a class="nav-cta" href="#pathways">Explore learning</a>
@@ -178,7 +179,7 @@
       <div class="principle"><strong>Built together</strong><span>Students, mentors and communities shape the journey.</span></div>
     </section>
     <section class="section" id="pathways" aria-labelledby="pathways-title">
-      <div class="section-heading"><h2 id="pathways-title">Proposed degree programs.</h2><p>Six degree concepts across four levels, pending local authorization and accreditation. None are accredited or open for enrollment.</p></div>
+      <div class="section-heading"><h2 id="pathways-title">Proposed degree programs.</h2><p>Ten proposed programs, subject to local authorization and accreditation. Clinical programs require supervised in-person placements. None are accredited or open for enrollment.</p></div>
       <div class="pathways">
         <article class="pathway"><span class="number">01</span><span class="degree-level">Proposed Bachelor of Arts (B.A.)</span><h3>Community Development &amp; Public Leadership</h3><p>Study civic life, ethical leadership and community-led development.</p></article>
         <article class="pathway"><span class="number">02</span><span class="degree-level">Proposed Bachelor of Science (B.S.)</span><h3>Computing &amp; Responsible Data</h3><p>Build foundations in software, data literacy and responsible technology.</p></article>
@@ -186,6 +187,10 @@
         <article class="pathway"><span class="number">04</span><span class="degree-level">Proposed Associate of Arts (A.A.)</span><h3>Community Leadership &amp; Development</h3><p>Build foundations in community organizing, communication and local project coordination.</p></article>
         <article class="pathway"><span class="number">05</span><span class="degree-level">Proposed Master of Science (M.S.)</span><h3>Applied Data Science &amp; Responsible AI</h3><p>Advance skills in statistical analysis, data governance and human-centered AI.</p></article>
         <article class="pathway"><span class="number">06</span><span class="degree-level">Proposed Doctor of Philosophy (Ph.D.)</span><h3>Community Development &amp; Public Policy</h3><p>Design original research on inclusive public systems and community-led development.</p></article>
+        <article class="pathway"><span class="number">07</span><span class="degree-level">Proposed Bachelor of Science (B.S.)</span><h3>Public Health</h3><p>Study disease prevention, health promotion and community health systems through online coursework.</p></article>
+        <article class="pathway"><span class="number">08</span><span class="degree-level">Proposed Bachelor of Science (B.S.)</span><h3>Health Informatics</h3><p>Explore health data, digital records and technology for safe, responsible care.</p></article>
+        <article class="pathway"><span class="number">09</span><span class="degree-level">Proposed clinical degree pathway</span><h3>Nursing &amp; Allied Health</h3><p>Combine online coursework with required supervised clinical practice at approved local sites.</p></article>
+        <article class="pathway"><span class="number">10</span><span class="degree-level">Proposed physician-training pathway</span><h3>Medicine</h3><p>Combine online medical theory with required supervised, in-person clinical placements and licensing; physician training cannot be fully online.</p></article>
       </div>
     </section>
     <section class="section" id="fields" aria-labelledby="fields-title">
@@ -203,6 +208,15 @@
         <article class="field-card"><span class="field-index">10</span><h3>Services &amp; Applied Skills</h3><p>Logistics, hospitality, public services, technical trades and clean-energy operations.</p></article>
       </div>
       <p class="field-note">This is a non-exhaustive concept map. Regulated professions and clinical programs would require separate approval and licensing in each relevant jurisdiction.</p>
+    </section>
+    <section class="section" id="care" aria-labelledby="care-title">
+      <div class="section-heading"><h2 id="care-title">Ngandu University Telemedicine Hospital.</h2><p>A proposed virtual-care service connecting communities with licensed clinicians through local hospital partners.</p></div>
+      <div class="field-grid">
+        <article class="field-card"><span class="field-index">01</span><h3>Virtual appointments</h3><p>Request a video or phone consultation with a licensed clinician when the service launches and local coverage is available.</p></article>
+        <article class="field-card"><span class="field-index">02</span><h3>Clinical care and prescriptions</h3><p>Receive care from qualified clinicians, who may prescribe treatment when appropriate under local law.</p></article>
+        <article class="field-card"><span class="field-index">03</span><h3>Hospital referrals and follow-up</h3><p>Connect with local hospital teams for examinations, tests, urgent in-person care or ongoing treatment.</p></article>
+      </div>
+      <p class="field-note">This is a proposed telemedicine service, not an operating hospital or live clinic. There is no booking system and no hospital partnership or clinical service currently in place. Launch would depend on formal local hospital agreements, licensed clinicians, privacy safeguards and applicable regulations. Online care is not for emergencies; contact local emergency services for urgent medical help.</p>
     </section>
     <section class="funding" id="funding" aria-labelledby="funding-title">
       <div><p class="eyebrow">A different way to fund learning</p><h2 id="funding-title">Support should open doors, not add debt.</h2><p class="funding-copy">We are exploring a community-funded model with transparent, university-only learning credits. The preview shows how credits might be applied to an example course fee, without cash, trading or blockchain transactions.</p></div>

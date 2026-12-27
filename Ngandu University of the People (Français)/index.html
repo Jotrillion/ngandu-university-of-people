@@ -113,7 +113,7 @@
     @media (max-width: 760px) {
       .notice { padding-inline: 16px; font-size: 10px; }
       .site-header { height: 70px; padding-inline: 5vw; }
-      .nav a:not(.nav-cta) { display: none; }
+      .nav a:not(.nav-cta):not([href="#soins"]) { display: none; }
       .nav { gap: 10px; }
       .nav .nav-cta { padding: 10px 12px; font-size: 11px; }
       .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 56px; gap: 36px; }
@@ -153,6 +153,7 @@
     <nav class="nav" aria-label="Navigation principale">
       <a href="#parcours">Parcours d'études</a>
       <a href="#domaines">Domaines d'études</a>
+      <a href="#soins">Hôpital de télémédecine</a>
       <a href="#financement">Financement</a>
       <a href="#apropos">Notre approche</a>
       <a class="nav-cta" href="#parcours">Découvrir les parcours</a>
@@ -178,7 +179,7 @@
       <div class="principle"><strong>Construire ensemble</strong><span>Étudiants, mentors et communautés façonnent le parcours.</span></div>
     </section>
     <section class="section" id="parcours" aria-labelledby="parcours-title">
-      <div class="section-heading"><h2>Diplômes proposés.</h2><p>Six projets de diplômes répartis sur quatre niveaux, soumis aux autorisations et accréditations locales. Aucun n'est accrédité et les inscriptions ne sont pas ouvertes.</p></div>
+      <div class="section-heading"><h2 id="parcours-title">Diplômes proposés.</h2><p>Dix projets de programmes soumis aux autorisations et accréditations locales. Les formations cliniques nécessitent des stages pratiques supervisés en présentiel. Aucun n'est accrédité et les inscriptions ne sont pas ouvertes.</p></div>
       <div class="pathways">
         <article class="pathway"><span class="number">01</span><span class="degree-level">Licence proposée</span><h3>Développement communautaire et leadership public</h3><p>Étudiez la citoyenneté, le leadership éthique et le développement local.</p></article>
         <article class="pathway"><span class="number">02</span><span class="degree-level">Licence proposée</span><h3>Informatique et données responsables</h3><p>Acquérez des bases en programmation, en données et en technologies responsables.</p></article>
@@ -186,6 +187,10 @@
         <article class="pathway"><span class="number">04</span><span class="degree-level">Diplôme associé (A.A.) proposé</span><h3>Leadership et développement communautaires</h3><p>Acquérez des bases en mobilisation communautaire, communication et coordination de projets locaux.</p></article>
         <article class="pathway"><span class="number">05</span><span class="degree-level">Master (M.S.) proposé</span><h3>Science des données appliquée et IA responsable</h3><p>Approfondissez l'analyse statistique, la gouvernance des données et l'IA centrée sur l'humain.</p></article>
         <article class="pathway"><span class="number">06</span><span class="degree-level">Doctorat (Ph.D.) proposé</span><h3>Développement communautaire et politiques publiques</h3><p>Menez des recherches originales sur les politiques inclusives et le développement porté par les communautés.</p></article>
+        <article class="pathway"><span class="number">07</span><span class="degree-level">Licence en sciences (B.S.) proposée</span><h3>Santé publique</h3><p>Étudiez la prévention des maladies, la promotion de la santé et les systèmes de santé communautaires en ligne.</p></article>
+        <article class="pathway"><span class="number">08</span><span class="degree-level">Licence en sciences (B.S.) proposée</span><h3>Informatique de la santé</h3><p>Découvrez les données de santé, les dossiers numériques et les technologies au service de soins sûrs et responsables.</p></article>
+        <article class="pathway"><span class="number">09</span><span class="degree-level">Parcours clinique proposé</span><h3>Soins infirmiers et professions paramédicales</h3><p>Associez des cours en ligne à des stages cliniques supervisés obligatoires dans des établissements agréés.</p></article>
+        <article class="pathway"><span class="number">10</span><span class="degree-level">Parcours de formation médicale proposé</span><h3>Médecine</h3><p>Associez théorie médicale en ligne et stages cliniques supervisés obligatoires en présentiel, ainsi qu'à l'obtention d'une autorisation d'exercer; la formation médicale ne peut pas être entièrement en ligne.</p></article>
       </div>
     </section>
     <section class="section" id="domaines" aria-labelledby="fields-title">
@@ -203,6 +208,15 @@
         <article class="field-card"><span class="field-index">10</span><h3>Services et compétences appliquées</h3><p>Logistique, hôtellerie, services publics, métiers techniques et énergies propres.</p></article>
       </div>
       <p class="field-note">Cette cartographie est indicative et non exhaustive. Les professions réglementées et les formations cliniques nécessiteraient des autorisations et agréments spécifiques dans chaque juridiction concernée.</p>
+    </section>
+    <section class="section" id="soins" aria-labelledby="care-title">
+      <div class="section-heading"><h2 id="care-title">L'hôpital de télémédecine de Ngandu Université.</h2><p>Un service de soins virtuels envisagé, reliant les communautés à des professionnels agréés grâce à des partenariats avec des hôpitaux locaux.</p></div>
+      <div class="field-grid">
+        <article class="field-card"><span class="field-index">01</span><h3>Rendez-vous virtuels</h3><p>Demandez une consultation vidéo ou téléphonique avec un professionnel agréé, lorsque le service sera lancé et disponible localement.</p></article>
+        <article class="field-card"><span class="field-index">02</span><h3>Soins médicaux et ordonnances</h3><p>Recevez des soins de professionnels qualifiés, qui peuvent prescrire un traitement si cela est indiqué et autorisé par la loi locale.</p></article>
+        <article class="field-card"><span class="field-index">03</span><h3>Orientation et suivi hospitaliers</h3><p>Entrez en contact avec des équipes hospitalières locales pour des examens, des tests, des soins urgents en personne ou un suivi.</p></article>
+      </div>
+      <p class="field-note">Il s'agit d'un projet de télémédecine, et non d'un hôpital ou d'une clinique en activité. Aucun système de rendez-vous, partenariat hospitalier ni service clinique n'est actuellement en place. Le lancement dépendrait d'accords formels avec des hôpitaux locaux, de professionnels agréés, de garanties de confidentialité et du respect des réglementations applicables. La télémédecine ne remplace pas les urgences; en cas d'urgence médicale, contactez les services d'urgence locaux.</p>
     </section>
     <section class="funding" id="financement" aria-labelledby="funding-title">
       <div><p class="eyebrow">Une autre façon de financer les études</p><h2>Le soutien doit ouvrir des portes, pas créer des dettes.</h2><p class="funding-copy">Nous étudions un modèle financé par la communauté, avec des crédits d'apprentissage transparents et utilisables uniquement au sein de l'université. Cette simulation montre comment ils pourraient s'appliquer à des frais de cours fictifs, sans argent, échange ni transaction blockchain.</p></div>
